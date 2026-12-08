@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bimbis Latein-Coach</title>
+<!-- iPad/iPhone: als App vom Home-Bildschirm starten (Vollbild, eigenes Symbol) -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Latein-Coach">
+<meta name="theme-color" content="#FBF7EE">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="grafik/latein-app-icon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/stil.css">
+<link rel="stylesheet" href="css/seiten.css">
+</head>
+<body>
+<main id="app" aria-live="polite"><p class="laden">Salvē! Einen Moment …</p></main>
+<script type="module" src="js/app.js"></script>
+<script>
+/* Offline-Betrieb: Service Worker speichert alle Dateien beim ersten Laden.
+   Lokal (localhost) nur mit ?sw=1, sonst liefert er beim Entwickeln alte Dateien aus dem Cache. */
+if ("serviceWorker" in navigator && (location.protocol === "https:" || /[?&]sw=1/.test(location.search))) {
+  window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
+}
+</script>
+</body>
+</html>

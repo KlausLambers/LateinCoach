@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "projekt": "Bimbis Latein-Coach",
+    "inhalt": "Bibliothek zum Aufschlauen (ohne Prüfung): Geschichte, Grammatik-Kapitel, Wohnen, Lehnwörter, Familie, Übungen zum Aufdecken.",
+    "hinweis": "Alle Texte selbst geschrieben, keine Buchtexte (das Web-Repo ist öffentlich). Formatierung: *fett*, _lateinisch_ (Serifenschrift, antippbar zum Vorlesen). auto = Tabelle, die die App aus grammatik.json bzw. vokabeln.json erzeugt. Die Vokabel-Lernkarten kommen direkt aus vokabeln.json (paeckchen)."
+  },
+
+  "geschichte": {
+    "titel": "Ein Tag bei den Corneliern",
+    "einleitung": "Diese Geschichte erzählt den Tag, den du im Parcours erlebst. Lies Satz für Satz, tippe Wörter an, die du nicht kennst, und klappe die Übersetzung erst auf, wenn du es selbst versucht hast.",
+    "abschnitte": [
+      {"station": 1, "titel": "Besuch im Ātrium", "saetze": ["s101", "s102", "s103", "s104", "s105", "s106", "s107", "s108", "s109", "s110", "s111", "s112"]},
+      {"station": 2, "titel": "Fangen im Peristȳlium", "saetze": ["s201", "s202", "s203", "s204", "s205", "s206", "s207", "s208", "s209", "s210"]},
+      {"station": 3, "titel": "Essen im Trīclīnium", "saetze": ["s301", "s302", "s303", "s304", "s305", "s306", "s307", "s308", "s309"]},
+      {"station": 4, "titel": "Arbeit in der Culīna", "saetze": ["s401", "s402", "s403", "s404", "s405", "s406", "s407", "s408", "s409"]},
+      {"station": 5, "titel": "Pflicht im Tablīnum", "saetze": ["s501", "s502", "s503", "s504", "s505", "s506", "s507", "s508", "s509"]},
+      {"station": 6, "titel": "Abends im Cubiculum", "saetze": ["s601", "s602", "s603", "s604", "s605", "s606", "s607", "s608"]}
+    ]
+  },
+
+  "kapitel": [
+    {"id": "k-familia", "lektion": 0, "titel": "Wer gehört zur familia?",
+     "text": "Eine römische _familia_ ist mehr als Eltern und Kinder: Dazu gehören auch die Großeltern und die Sklavinnen und Sklaven, die im Haus arbeiten. Deshalb übersetzen wir _familia_ oft mit *Hausgemeinschaft*.",
+     "auto": "paeckchen:p01,p02"},
+    {"id": "k-genus", "lektion": 1, "titel": "Männlich, weiblich, sächlich: das Genus",
+     "text": "Jedes Substantiv hat ein *Genus*: Maskulinum (m.), Femininum (f.) oder Neutrum (n.). Wörter auf -us sind meist m. (_servus_), Wörter auf -a meist f. (_serva_). Bei Menschen passt das Genus zum Geschlecht: _pater_ ist m., _māter_ ist f. Achtung: _catella_ ist f. (die Hündin), auch wenn wir im Deutschen „das Hündchen“ sagen.",
+     "auto": "genus_beispiele"},
+    {"id": "k-kasus", "lektion": 1, "titel": "Wer? und Wen? – Nominativ und Akkusativ",
+     "text": "Der *Nominativ* antwortet auf „Wer oder was?“, er ist das Subjekt. Der *Akkusativ* antwortet auf „Wen oder was?“. Im Singular endet er immer auf -m: _avum_, _servam_, _patrem_. Die Endung verrät, wer wen sucht, nicht die Stellung im Satz: _Cornēliam Aulus quaerit._ heißt „Aulus sucht Cornelia“.",
+     "auto": "akkusativ_sg"},
+    {"id": "k-satzglieder", "lektion": 1, "titel": "Wer spielt welche Rolle im Satz?",
+     "text": "Das *Prädikat* sagt, was passiert. Das *Subjekt* sagt, wer es tut. Das *Akkusativobjekt* sagt, wen es trifft. Fehlt das Subjekt, steckt es in der Endung: _Avum videt._ heißt „Er (oder sie) sieht den Großvater“.",
+     "auto": "satzglieder_beispiele"},
+    {"id": "k-kleine-woerter", "lektion": 1, "titel": "Kleine Wörter, große Wirkung",
+     "text": "Kleine Wörter wie _nam_, _sed_, _ubī_ oder _tum_ verändern sich nie. Man kann sie nicht erraten, deshalb lohnt es sich, sie besonders gut zu lernen. Tipp: Lerne sie paarweise mit Gegensätzen, zum Beispiel _nunc_ (jetzt) und _tum_ (dann).",
+     "auto": "paeckchen:p03,p04,p11"},
+    {"id": "k-verben", "lektion": 2, "titel": "Einer oder mehrere? Verben mit -t und -nt",
+     "text": "Tut *einer* etwas, endet das Verb auf -t: _Lycus labōrat._ Tun *mehrere* etwas, endet es auf -nt: _Lycus et Dēlia labōrant._ Der *Infinitiv* (die Grundform) endet auf -re: _labōrāre_. Bei manchen Verben steht vor der Endung ein Bindevokal: _quaer-i-t_, _quaer-u-nt_, _audi-u-nt_. Nur _esse_ (sein) tanzt aus der Reihe: _est_ und _sunt_.",
+     "auto": "verbtabelle"},
+    {"id": "k-substantive", "lektion": 2, "titel": "Endungen der Substantive",
+     "text": "Im Plural endet der Nominativ auf -ī, -ae oder -ēs, der Akkusativ auf -ōs, -ās oder -ēs. Tippe in der Tabelle eine Form an, dann hörst du sie.",
+     "auto": "endungstabelle"},
+    {"id": "k-kongruenz", "lektion": 2, "titel": "Subjekt und Prädikat passen zusammen",
+     "text": "Subjekt und Prädikat stimmen im *Numerus* überein: ein Subjekt, ein -t; mehrere Subjekte, ein -nt. _Serva labōrat._ – _Servae labōrant._ Auch das Wort nach _est_ oder _sunt_ passt sich an: _Dēlia serva est._ – _Dēlia et Crispīna servae sunt._"},
+    {"id": "k-vokativ", "lektion": 2, "titel": "Wie rufe ich jemanden? Der Vokativ",
+     "text": "Ruft man jemanden, benutzt man den *Vokativ*. Meist sieht er aus wie der Nominativ: _Cornēlia!_ Nur Wörter auf -us bekommen ein -e: _Aule!_, _Lyce!_ Und Wörter auf -ius enden auf -ī: _Decī!_, _fīlī!_",
+     "auto": "vokativ"},
+    {"id": "k-neutrum", "lektion": 2, "titel": "Das Neutrum: zweimal dieselbe Form",
+     "text": "Bei sächlichen Wörtern wie _officium_, _ātrium_ und _ōtium_ sind Nominativ und Akkusativ *gleich*. Im Plural enden beide auf -a: _officia_. Welches Satzglied gemeint ist, verrät dir das Prädikat: _Officium nōn placet._ (Subjekt) – _Pater officium explet._ (Objekt)."},
+    {"id": "k-texttipps", "lektion": 2, "titel": "Gleiche Form, andere Rolle",
+     "text": "_parentēs_ kann Subjekt oder Objekt sein. Schau aufs Prädikat: _Parentēs ātrium intrant._ (mehrere → Subjekt) – _Aulus parentēs videt._ (einer sieht → Objekt). Und die Endung -a kann zu verschiedenen Wörtern gehören: _serva_ (eine Sklavin) oder _officia_ (mehrere Pflichten). Wer den Nominativ aus dem Vokabular kennt, ist auf der sicheren Seite."},
+    {"id": "k-satz-knacken", "lektion": 2, "titel": "So knackst du einen Satz",
+     "text": "*1.* Prädikat suchen: Endet es auf -t oder -nt? *2.* Das passende Subjekt im Nominativ suchen. *3.* Akkusative (-m, -ōs, -ās, -ēs) als Objekt übersetzen. *4.* Beim Neutrum entscheidet das Prädikat.",
+     "auto": "vorgehen"},
+    {"id": "k-wohnen", "lektion": 1, "titel": "Wo die Römer wohnten",
+     "text": "Reiche Römer wie die Cornelier wohnten in einer *domus*, einem Haus nur für die Familie. Die meisten Menschen in Rom lebten aber in engen Mietshäusern, den *īnsulae*, oft ohne Küche und Wasser. Tippe auf dem Bild der Villa einen Raum an!",
+     "auto": "raeume"},
+    {"id": "k-lehnwoerter", "lektion": 1, "titel": "Wörter, die wir noch kennen",
+     "text": "Viele deutsche und englische Wörter stammen aus dem Lateinischen. Wenn du sie kennst, kannst du lateinische Wörter leichter behalten.",
+     "auto": "lehnwoerter"},
+    {"id": "k-sklaven", "lektion": 2, "titel": "Der feine Unterschied: frei oder unfrei",
+     "text": "Alle gehören zur _familia_, aber nicht alle dürfen dasselbe. Aulus und Cornēlia dürfen spielen, Dēlia und Lycus müssen arbeiten, obwohl Dēlia kaum älter ist als Cornēlia. Sklavinnen und Sklaven bekamen keinen Lohn und gehörten ihrem Herrn wie ein Gegenstand. In der Stadt ging es ihnen oft besser als auf dem Land, und viele wurden irgendwann freigelassen. Was meinst du: Ist das gerecht?"}
+  ],
+
+  "raeume": [
+    {"id": "vestibulum", "latein": "vestibulum", "deutsch": "Eingang", "text": "Der Eingang von der Straße. Im Boden ein Mosaik zur Begrüßung: _SALVĒ_."},
+    {"id": "atrium", "latein": "ātrium", "deutsch": "Empfangshalle", "text": "Der wichtigste Raum. Hier empfängt die Familie Gäste. In der Mitte fängt ein Becken (_impluvium_) das Regenwasser auf, das durch eine Öffnung im Dach fällt. Im Hausaltar (_larārium_) wohnen die Schutzgötter des Hauses."},
+    {"id": "tablinum", "latein": "tablīnum", "deutsch": "Arbeitszimmer", "text": "Hier arbeitet der Hausherr, liest Schriftrollen und empfängt Leute, die etwas von ihm wollen."},
+    {"id": "peristylium", "latein": "peristȳlium", "deutsch": "Säulengarten", "text": "Ein Garten mit Brunnen, ringsum von Säulen umgeben. Hier spielen die Kinder, und hier ist es im Sommer schön kühl."},
+    {"id": "triclinium", "latein": "trīclīnium", "deutsch": "Speisezimmer", "text": "Das Wort heißt „drei Liegen“. Vornehme Römer aßen im Liegen, auf drei Liegen rund um einen Tisch."},
+    {"id": "culina", "latein": "culīna", "deutsch": "Küche", "text": "Hier kochen die Sklavinnen und Sklaven auf einem gemauerten Herd. Vorräte stehen in großen Tonkrügen, den Amphoren."},
+    {"id": "cella", "latein": "cella", "deutsch": "Vorratskammer", "text": "Hier lagern Wein, Öl und Getreide in Amphoren."},
+    {"id": "cubiculum", "latein": "cubiculum", "deutsch": "Schlafzimmer", "text": "Ein kleiner Raum mit Bett und Truhe. Schränke gab es kaum, man bewahrte die Sachen in Truhen auf."},
+    {"id": "taberna", "latein": "taberna", "deutsch": "Laden", "text": "Ein Laden zur Straße hin. Manche Hausbesitzer vermieteten ihn an Händler."}
+  ],
+
+  "steckbriefe": [
+    {"figur": "avus-firmus", "text": "Der Großvater Pūblius Cornēlius Firmus kommt heute zu Besuch. Er hat in der Stadt Geschäfte zu erledigen und freut sich auf seine Enkel."},
+    {"figur": "pater-priscus", "text": "Der Vater Quīntus Cornēlius Prīscus ist der Hausherr. Er bestimmt, was im Haus geschieht, und arbeitet viel im Tablīnum."},
+    {"figur": "mater-valeria", "text": "Die Mutter Valeria führt den Haushalt und sagt den Sklavinnen und Sklaven, was zu tun ist. Für sie ist sie die _domina_."},
+    {"figur": "filius-faustus", "text": "Aulus Cornēlius Faustus ist der Sohn. Er spielt am liebsten Fangen und stellt gern unbequeme Fragen."},
+    {"figur": "filia-cornelia", "text": "Cornēlia ist die Tochter. Sie ist schnell, lacht gern und liebt die Hündin Issa."},
+    {"figur": "serva-delia", "text": "Dēlia ist eine Sklavin. Sie ist noch ein Mädchen und würde gern mitspielen, muss aber in der Küche arbeiten."},
+    {"figur": "servus-lycus", "text": "Lycus ist ein Sklave. Er putzt das Ātrium und hilft in der Küche, macht aber auch gern mal Pause."},
+    {"figur": "catella-issa", "text": "Issa ist die kleine Hündin der Familie. Am liebsten klaut sie Würstchen (_botellum_) und bringt alles durcheinander."}
+  ],
+
+  "uebungen": [
+    {"id": "u1", "titel": "Akkusative gesucht", "aufgabe": "Bilde zur Form im Nominativ den Akkusativ und umgekehrt.",
+     "eintraege": [["avus", "avum"], ["serva", "servam"], ["pater", "patrem"], ["fīliam", "fīlia"], ["dominum", "dominus"], ["clāmor", "clāmōrem"]]},
+    {"id": "u2", "titel": "Einer oder mehrere?", "aufgabe": "Bilde den Plural bzw. den Singular.",
+     "eintraege": [["servus", "servī"], ["puella", "puellae"], ["frāter", "frātrēs"], ["officium", "officia"], ["dominae", "domina"], ["virī", "vir"]]},
+    {"id": "u3", "titel": "Welche Endung fehlt?", "aufgabe": "Ergänze -t oder -nt.",
+     "eintraege": [["Servus labōra__.", "labōrat"], ["Puer et puella rīde__.", "rīdent"], ["Catella curri__.", "currit"], ["Parentēs veniu__.", "veniunt"]]},
+    {"id": "u4", "titel": "Wie ruft man sie?", "aufgabe": "Bilde den Vokativ.",
+     "eintraege": [["Aulus", "Aule!"], ["Cornēlia", "Cornēlia!"], ["Lycus", "Lyce!"], ["Decius", "Decī!"], ["fīlius", "fīlī!"], ["līberī", "līberī!"]]},
+    {"id": "u5", "titel": "Irrläufer", "aufgabe": "Welches Wort passt nicht? Warum?",
+     "eintraege": [["avus · pater · māter · servus", "māter (die anderen sind m.)"], ["currit · venit · intrat · sed", "sed (kein Verb)"], ["servum · dominum · avus · fīlium", "avus (Nominativ, die anderen Akkusativ)"], ["clāmant · rīdent · lūdit · veniunt", "lūdit (Singular)"]]},
+    {"id": "u6", "titel": "Subjekt oder Objekt?", "aufgabe": "Ist das markierte Wort Subjekt oder Akkusativobjekt?",
+     "eintraege": [["*Ōtium* placet.", "Subjekt"], ["Aulus *ōtium* amat.", "Akkusativobjekt"], ["*Parentēs* veniunt.", "Subjekt"], ["Aulus *parentēs* videt.", "Akkusativobjekt"]]}
+  ]
+}

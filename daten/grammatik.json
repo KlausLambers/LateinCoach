@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "projekt": "Bimbis Latein-Coach",
+    "inhalt": "Grammatik Lektion 1 (Genus, Akkusativ Sg., Satzglieder, verstecktes Subjekt, kleine Wörter, Lehnwörter) und Lektion 2 (Verben, Substantive, Kongruenz, Vokativ, Neutrum, Texttipps)",
+    "quelle": "Latein L2 - 2 Grammatik (Prompted Drive), G8 bis G12, T1, T2",
+    "hinweis": "Alle Formen mit Makron wie im Buch. stamm und endung sind getrennt, damit Zuordnungsspiele (Wortwolke: Endung zu Stamm) direkt daraus gebaut werden koennen."
+  },
+
+  "lektion1": {
+    "quelle": "Lektion 1 „Wohnen im alten Rom“, Übungen S. 19–21 (eigene Beispiele)",
+    "genus": {
+      "regel": "Jedes Substantiv hat ein Genus (grammatisches Geschlecht): Maskulinum (m.), Femininum (f.) oder Neutrum (n.). Wörter auf -us sind meist m., Wörter auf -a meist f. Bei Personen richtet sich das Genus nach dem natürlichen Geschlecht.",
+      "beispiele": {
+        "m": ["avus", "servus", "dominus", "fīlius", "pater"],
+        "f": ["familia", "fīlia", "serva", "domina", "catella", "māter"],
+        "n": ["ātrium", "officium", "botellum"]
+      },
+      "vergleich_deutsch": "Manchmal ist das Genus im Lateinischen anders als im Deutschen: catella ist f. (die Hündin), aber im Deutschen sagen wir „das Hündchen“; clāmor ist m. (der Lärm), aber „das Geschrei“."
+    },
+    "kasus": {
+      "regel": "Der Nominativ antwortet auf „Wer oder was?“ und ist das Subjekt. Der Akkusativ antwortet auf „Wen oder was?“ und ist meist das Akkusativobjekt.",
+      "akkusativ_sg": "Im Akkusativ Singular endet das Wort auf -m: -um (o-Deklination), -am (a-Deklination), -em (konsonantische Deklination).",
+      "beispiele": [
+        {"nominativ": "avus", "akkusativ": "avum", "stamm": "av", "deklination": "o"},
+        {"nominativ": "serva", "akkusativ": "servam", "stamm": "serv", "deklination": "a"},
+        {"nominativ": "pater", "akkusativ": "patrem", "stamm": "patr", "deklination": "kons"},
+        {"nominativ": "māter", "akkusativ": "mātrem", "stamm": "mātr", "deklination": "kons"},
+        {"nominativ": "clāmor", "akkusativ": "clāmōrem", "stamm": "clāmōr", "deklination": "kons"}
+      ]
+    },
+    "satzglieder": {
+      "regel": "Das Prädikat sagt, was passiert (Wer tut etwas? → das Verb). Das Subjekt sagt, wer es tut (Nominativ). Das Akkusativobjekt sagt, wen oder was es betrifft (Akkusativ).",
+      "farben": {"subjekt": "unterstrichen", "praedikat": "doppelt unterstrichen", "objekt": "geschlängelt"},
+      "beispiele": [
+        {"latein": "Aulus avum exspectat.", "subjekt": "Aulus", "praedikat": "exspectat", "objekt": "avum", "deutsch": "Aulus erwartet den Großvater."},
+        {"latein": "Māter fīliam videt.", "subjekt": "Māter", "praedikat": "videt", "objekt": "fīliam", "deutsch": "Die Mutter sieht die Tochter."}
+      ],
+      "reihenfolge": "Im Lateinischen steht das Prädikat oft am Ende. Die Endung verrät, wer Subjekt und wer Objekt ist, nicht die Stellung im Satz: Cornēliam Aulus quaerit = Aulus sucht Cornelia."
+    },
+    "verstecktes_subjekt": {
+      "regel": "Steht kein Subjekt im Satz, steckt es in der Endung des Prädikats: -t heißt „er, sie oder es“. Welches davon passt, verrät der Satz davor.",
+      "beispiel": {"latein": "Aulus lūdit. Avum videt.", "deutsch": "Aulus spielt. Er sieht den Großvater."}
+    },
+    "praedikat_sg3": {
+      "regel": "In Lektion 1 tut immer eine Person etwas: Das Prädikat endet auf -t (3. Person Singular).",
+      "beispiele": ["clāmat", "videt", "audit", "quaerit", "est"]
+    },
+    "kleine_woerter": {
+      "regel": "Kleine Wörter (Adverbien, Konjunktionen, Fragewörter) ändern ihre Form nie. Man kann sie nicht erschließen und verwechselt sie leicht, deshalb besonders gut einprägen.",
+      "woerter": ["nam", "sed", "et", "etiam", "nōn", "hodiē", "subitō", "tum", "ibī", "nunc", "ubī?", "quid?", "ecce!"]
+    }
+  },
+
+  "lehnwoerter": [
+    {"latein": "statua", "deutsch": "Statue", "englisch": "statue"},
+    {"latein": "fenestra", "deutsch": "Fenster"},
+    {"latein": "schola", "deutsch": "Schule", "englisch": "school"},
+    {"latein": "cāseus", "deutsch": "Käse"},
+    {"latein": "īnsula", "deutsch": "Insel", "englisch": "island", "hinweis": "im alten Rom auch: Mietshaus"},
+    {"latein": "color", "deutsch": "Farbe (Kolorit)", "englisch": "colour"},
+    {"latein": "templum", "deutsch": "Tempel", "englisch": "temple"},
+    {"latein": "familia", "deutsch": "Familie", "englisch": "family"},
+    {"latein": "culīna", "deutsch": "Küche", "englisch": "kitchen", "hinweis": "auch: kulinarisch"},
+    {"latein": "pater, māter, frāter", "deutsch": "Vater, Mutter, Bruder", "englisch": "father, mother, brother"},
+    {"latein": "labor", "deutsch": "Labor", "englisch": "labour"},
+    {"latein": "officium", "deutsch": "Offizier, offiziell", "englisch": "office"},
+    {"latein": "vir", "deutsch": "Werwolf (wer = Mann)", "hinweis": "verwandt"}
+  ],
+
+  "verben": {
+    "regel": "Tut eine Person etwas, endet das Praedikat auf -t, tun mehrere etwas, auf -nt. Der Infinitiv endet immer auf -re.",
+    "beispiele": [
+      {"latein": "Lycus labōrat.", "deutsch": "Lycus arbeitet."},
+      {"latein": "Lycus et Decius labōrant.", "deutsch": "Lycus und Decius arbeiten."}
+    ],
+    "konjugationen": [
+      {
+        "klasse": "a",
+        "name": "a-Konjugation",
+        "beispielverb": "rogāre",
+        "sg3": {"stamm": "roga", "endung": "t", "form": "rogat", "deutsch": "fragt"},
+        "pl3": {"stamm": "roga", "endung": "nt", "form": "rogant", "deutsch": "fragen"},
+        "infinitiv": {"stamm": "rogā", "endung": "re", "form": "rogāre"}
+      },
+      {
+        "klasse": "e",
+        "name": "e-Konjugation",
+        "beispielverb": "vidēre",
+        "sg3": {"stamm": "vide", "endung": "t", "form": "videt", "deutsch": "sieht"},
+        "pl3": {"stamm": "vide", "endung": "nt", "form": "vident", "deutsch": "sehen"},
+        "infinitiv": {"stamm": "vidē", "endung": "re", "form": "vidēre"}
+      },
+      {
+        "klasse": "i",
+        "name": "i-Konjugation",
+        "beispielverb": "audīre",
+        "sg3": {"stamm": "audi", "endung": "t", "form": "audit", "deutsch": "hört"},
+        "pl3": {"stamm": "audi", "bindevokal": "u", "endung": "nt", "form": "audiunt", "deutsch": "hören"},
+        "infinitiv": {"stamm": "audī", "endung": "re", "form": "audīre"}
+      },
+      {
+        "klasse": "kons",
+        "name": "konsonantische Konjugation",
+        "beispielverb": "quaerere",
+        "sg3": {"stamm": "quaer", "bindevokal": "i", "endung": "t", "form": "quaerit", "deutsch": "sucht"},
+        "pl3": {"stamm": "quaer", "bindevokal": "u", "endung": "nt", "form": "quaerunt", "deutsch": "suchen"},
+        "infinitiv": {"stamm": "quaer", "bindevokal": "e", "endung": "re", "form": "quaerere"}
+      },
+      {
+        "klasse": "unreg",
+        "name": "esse (sein), unregelmäßig",
+        "beispielverb": "esse",
+        "sg3": {"form": "est", "deutsch": "er/sie/es ist"},
+        "pl3": {"form": "sunt", "deutsch": "sie sind"},
+        "infinitiv": {"form": "esse"}
+      }
+    ],
+    "merke": [
+      "Die 3. Person Plural endet auf -nt, die Infinitivendung ist -re.",
+      "Bei manchen Formen steht vor der Endung ein Bindevokal (-e-, -i- oder -u-).",
+      "Den Infinitiv findest du immer in der 1. Spalte des Vokabulars."
+    ],
+    "verben_nach_klasse": {
+      "a": ["clāmāre", "labōrāre", "cantāre", "exspectāre", "rogāre", "intrāre", "amāre", "captāre", "pūrgāre"],
+      "e": ["gaudēre", "vidēre", "rīdēre", "tenēre", "respondēre", "dēbēre", "explēre", "placēre"],
+      "i": ["venīre", "audīre"],
+      "kons": ["lūdere", "currere", "quaerere", "dīcere", "neglegere", "pergere"],
+      "unreg": ["esse"]
+    }
+  },
+
+  "substantive": {
+    "regel": "Nominativ Plural endet auf -ī, -ae oder -ēs. Akkusativ Plural endet auf -ōs, -ās oder -ēs.",
+    "beispielsatz": {
+      "latein": "Servī veniunt, nam līberōs et servās audiunt.",
+      "deutsch": "Die Sklaven kommen, denn sie hören die Kinder und die Sklavinnen.",
+      "analyse": "Servī = Subjekt (Nom. Pl.), līberōs und servās = Objekte (Akk. Pl.)"
+    },
+    "deklinationen": [
+      {
+        "deklination": "o",
+        "name": "o-Deklination",
+        "beispielwort": "servus",
+        "genus": "m",
+        "formen": {
+          "sg_nom": {"stamm": "serv", "endung": "us", "form": "servus", "deutsch": "der Sklave"},
+          "sg_akk": {"stamm": "serv", "endung": "um", "form": "servum", "deutsch": "den Sklaven"},
+          "pl_nom": {"stamm": "serv", "endung": "ī", "form": "servī", "deutsch": "die Sklaven"},
+          "pl_akk": {"stamm": "serv", "endung": "ōs", "form": "servōs", "deutsch": "die Sklaven"}
+        }
+      },
+      {
+        "deklination": "a",
+        "name": "a-Deklination",
+        "beispielwort": "fīlia",
+        "genus": "f",
+        "formen": {
+          "sg_nom": {"stamm": "fīli", "endung": "a", "form": "fīlia", "deutsch": "die Tochter"},
+          "sg_akk": {"stamm": "fīli", "endung": "am", "form": "fīliam", "deutsch": "die Tochter"},
+          "pl_nom": {"stamm": "fīli", "endung": "ae", "form": "fīliae", "deutsch": "die Töchter"},
+          "pl_akk": {"stamm": "fīli", "endung": "ās", "form": "fīliās", "deutsch": "die Töchter"}
+        }
+      },
+      {
+        "deklination": "kons",
+        "name": "konsonantische Deklination",
+        "beispielwort": "pater",
+        "genus": "m",
+        "formen": {
+          "sg_nom": {"form": "pater", "deutsch": "der Vater"},
+          "sg_akk": {"stamm": "patr", "endung": "em", "form": "patrem", "deutsch": "den Vater"},
+          "pl_nom": {"stamm": "patr", "endung": "ēs", "form": "patrēs", "deutsch": "die Väter"},
+          "pl_akk": {"stamm": "patr", "endung": "ēs", "form": "patrēs", "deutsch": "die Väter"}
+        }
+      },
+      {
+        "deklination": "o_neutrum",
+        "name": "o-Deklination, Neutrum",
+        "beispielwort": "officium",
+        "genus": "n",
+        "formen": {
+          "sg_nom": {"stamm": "offici", "endung": "um", "form": "officium", "deutsch": "die Pflicht"},
+          "sg_akk": {"stamm": "offici", "endung": "um", "form": "officium", "deutsch": "die Pflicht"},
+          "pl_nom": {"stamm": "offici", "endung": "a", "form": "officia", "deutsch": "die Pflichten"},
+          "pl_akk": {"stamm": "offici", "endung": "a", "form": "officia", "deutsch": "die Pflichten"}
+        },
+        "neutrumregel": "Nominativ und Akkusativ haben dieselbe Form. Im Plural enden sie immer auf -a."
+      }
+    ],
+    "endungen_uebersicht": {
+      "o": {"sg_nom": "-us", "sg_akk": "-um", "pl_nom": "-ī", "pl_akk": "-ōs"},
+      "a": {"sg_nom": "-a", "sg_akk": "-am", "pl_nom": "-ae", "pl_akk": "-ās"},
+      "kons": {"sg_nom": "(verschieden)", "sg_akk": "-em", "pl_nom": "-ēs", "pl_akk": "-ēs"},
+      "o_neutrum": {"sg_nom": "-um", "sg_akk": "-um", "pl_nom": "-a", "pl_akk": "-a"}
+    },
+    "hinweis_zu_servi": "Der Plural servī schließt neben den Sklaven auch die Sklavinnen ein."
+  },
+
+  "kongruenz": {
+    "regel": "Subjekt und Prädikat stimmen im Numerus (Singular oder Plural) überein. Auch das Prädikatsnomen richtet sich nach dem Numerus des Subjekts.",
+    "beispiele": [
+      {"latein": "Crispīna serva est. Labōrat.", "deutsch": "Crispina ist eine Sklavin. Sie arbeitet."},
+      {"latein": "Crispīna et Dēlia servae sunt. Labōrant.", "deutsch": "Crispina und Delia sind Sklavinnen. Sie arbeiten."}
+    ]
+  },
+
+  "vokativ": {
+    "regel": "Der Vokativ (Anredeform) hat meistens dieselbe Form wie der Nominativ. Nur in der o-Deklination im Singular hat er eine eigene Form.",
+    "sonderformen": [
+      {"nominativ": "Aulus", "vokativ": "Aule", "regel": "Wörter auf -us enden im Vokativ auf -e"},
+      {"nominativ": "Lycus", "vokativ": "Lyce", "regel": "Wörter auf -us enden im Vokativ auf -e"},
+      {"nominativ": "Decius", "vokativ": "Decī", "regel": "Wörter auf -ius enden im Vokativ auf -ī"},
+      {"nominativ": "fīlius", "vokativ": "Fīlī", "regel": "Wörter auf -ius enden im Vokativ auf -ī"}
+    ],
+    "gleiche_form": ["Cornēlia", "Crispīna", "Dēlia", "līberī"],
+    "beispiel": {
+      "latein": "Pater clāmat: „Līberī! Aule! Cornēlia! Decī!“",
+      "deutsch": "Der Vater ruft: „Kinder! Aulus! Cornelia! Decius!“"
+    }
+  },
+
+  "texttipps": {
+    "T1_gleiche_form_anderes_satzglied": {
+      "regel": "Parentēs kann Subjekt oder Objekt sein. Der Numerus des Prädikats hilft, das Subjekt zu finden.",
+      "beispiele": [
+        {"latein": "Parentēs peristȳlium intrant.", "deutsch": "Die Eltern betreten das Peristyl.", "praedikat": "intrant (Plural)", "parentes_ist": "Subjekt"},
+        {"latein": "Aulus parentēs videt.", "deutsch": "Aulus sieht die Eltern.", "praedikat": "videt (Singular)", "parentes_ist": "Akkusativobjekt"}
+      ]
+    },
+    "T2_gleiche_form_andere_deklination": {
+      "regel": "Die Endung -a kann zu verschiedenen Wörtern gehören. Wer den Nominativ aus dem Vokabular kennt, hat hier keine Probleme.",
+      "beispiele": [
+        {"latein": "Serva labōrat.", "deutsch": "Die Sklavin arbeitet.", "analyse": "serva = Femininum Singular"},
+        {"latein": "Officia nōn placent.", "deutsch": "Die Pflichten machen keinen Spaß.", "analyse": "officia = Neutrum Plural"}
+      ]
+    }
+  },
+
+  "vorgehen_bei_einem_satz": [
+    "Prädikat suchen und den Numerus bestimmen (-t oder -nt, est oder sunt).",
+    "Passendes Subjekt im Nominativ suchen. Der Numerus muss übereinstimmen.",
+    "Akkusativ-Formen (-um, -am, -em, -ōs, -ās, -ēs) als Objekt übersetzen.",
+    "Bei Neutra (officium, ātrium, ōtium) gilt: Nominativ und Akkusativ sind gleich, das Prädikat zeigt den Numerus."
+  ]
+}

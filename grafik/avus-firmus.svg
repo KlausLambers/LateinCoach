@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 340" width="200" height="340">
+<title>avus Pūblius Cornēlius Firmus</title>
+<ellipse cx="100" cy="326" rx="57" ry="7" fill="#000" opacity=".12"/><g transform="translate(100,330) scale(0.98) translate(-100,-330)"><ellipse cx="69" cy="78" rx="10" ry="17" fill="#cfcfd5" stroke="#4a3426" stroke-width="2"/><ellipse cx="131" cy="78" rx="10" ry="17" fill="#cfcfd5" stroke="#4a3426" stroke-width="2"/>
+<line x1="150" y1="140" x2="150" y2="320" stroke="#4a3426" stroke-width="9" stroke-linecap="round"/><line x1="150" y1="140" x2="150" y2="320" stroke="#9b6b3e" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="85" cy="319" rx="14" ry="6.5" fill="#9a6a3c" stroke="#4a3426" stroke-width="2"/><ellipse cx="115" cy="319" rx="14" ry="6.5" fill="#9a6a3c" stroke="#4a3426" stroke-width="2"/>
+<path d="M 70 118 Q 100 128 130 118 L 140 126 Q 146 190 154 300 L 46 300 Q 54 190 60 126 Z" fill="#d9a441" stroke="#4a3426" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M 78 150 Q 75 225 72 294" stroke="#000" stroke-opacity="0.14" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M 104 156 Q 106 225 108 294" stroke="#000" stroke-opacity="0.14" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M 124 162 Q 127 225 130 294" stroke="#000" stroke-opacity="0.14" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M 58 126 Q 92 116 116 124 Q 134 168 146 226 L 150 300 L 50 300 L 54 140 Z" fill="#fbf8f1" stroke="#4a3426" stroke-width="2.4" stroke-linejoin="round"/><path d="M 60 134 Q 96 126 114 128 Q 130 170 140 222" stroke="#b8b2a4" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M 76 170 Q 70 220 68 294 M 94 190 Q 92 240 90 294 M 116 210 Q 116 250 118 294" stroke="#b8b2a4" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M 50 295 L 150 295" stroke="#b23a3a" stroke-width="7"/><path d="M 60 134 Q 96 126 114 128 Q 130 170 140 222" stroke="#b23a3a" stroke-width="4" fill="none" stroke-linecap="round" stroke-opacity=".9"/>
+
+<line x1="62" y1="130" x2="54" y2="214" stroke="#4a3426" stroke-width="19" stroke-linecap="round"/>
+<line x1="62" y1="130" x2="54" y2="214" stroke="#efc79f" stroke-width="15" stroke-linecap="round"/>
+<line x1="62" y1="130" x2="56.0" y2="193.0" stroke="#4a3426" stroke-width="25" stroke-linecap="round"/>
+<line x1="62" y1="130" x2="56.0" y2="193.0" stroke="#fbf8f1" stroke-width="21" stroke-linecap="round"/>
+<circle cx="54" cy="214" r="8.5" fill="#efc79f" stroke="#4a3426" stroke-width="2"/>
+<line x1="138" y1="130" x2="150" y2="168" stroke="#4a3426" stroke-width="19" stroke-linecap="round"/>
+<line x1="138" y1="130" x2="150" y2="168" stroke="#efc79f" stroke-width="15" stroke-linecap="round"/>
+<line x1="138" y1="130" x2="142.56" y2="144.44" stroke="#4a3426" stroke-width="25" stroke-linecap="round"/>
+<line x1="138" y1="130" x2="142.56" y2="144.44" stroke="#d9a441" stroke-width="21" stroke-linecap="round"/>
+<circle cx="150" cy="168" r="8.5" fill="#efc79f" stroke="#4a3426" stroke-width="2"/>
+
+<path d="M 87 104 L 87 118 Q 100 138 113 118 L 113 104 Z" fill="#efc79f" stroke="#4a3426" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="66" cy="88" rx="6.5" ry="9.5" fill="#efc79f" stroke="#4a3426" stroke-width="2"/><ellipse cx="134" cy="88" rx="6.5" ry="9.5" fill="#efc79f" stroke="#4a3426" stroke-width="2"/><ellipse cx="100" cy="84" rx="35" ry="39" fill="#efc79f" stroke="#4a3426" stroke-width="2.4"/><path d="M 67 96 Q 63 130 100 133 Q 137 130 133 96 Q 126 106 114 101 Q 100 97 86 101 Q 74 106 67 96 Z" fill="#d6d6dc" stroke="#4a3426" stroke-width="2" stroke-linejoin="round"/><ellipse cx="78" cy="98" rx="7" ry="4.5" fill="#ff8f8f" opacity=".38"/><ellipse cx="122" cy="98" rx="7" ry="4.5" fill="#ff8f8f" opacity=".38"/><path d="M 98 88 Q 94 96 102 96" stroke="#c9946b" stroke-width="2.2" fill="none" stroke-linecap="round"/><ellipse cx="86" cy="82" rx="7.5" ry="8.5" fill="#fff" stroke="#4a3426" stroke-width="1.5"/>
+<circle cx="86" cy="83" r="5" fill="#6d93a6"/><circle cx="86" cy="83" r="2.6" fill="#1c1410"/>
+<circle cx="87.8" cy="80.5" r="1.6" fill="#fff"/><ellipse cx="114" cy="82" rx="7.5" ry="8.5" fill="#fff" stroke="#4a3426" stroke-width="1.5"/>
+<circle cx="114" cy="83" r="5" fill="#6d93a6"/><circle cx="114" cy="83" r="2.6" fill="#1c1410"/>
+<circle cx="115.8" cy="80.5" r="1.6" fill="#fff"/><path d="M 78 69.5 Q 86 63 94 66.5" stroke="#a3a3a8" stroke-width="2.8" stroke-linecap="round" fill="none"/><path d="M 106 66.5 Q 114 63 122 69.5" stroke="#a3a3a8" stroke-width="2.8" stroke-linecap="round" fill="none"/><path d="M 88 105 Q 100 117 112 105" stroke="#4a3426" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M 78 50 Q 92 42 106 47 M 86 54 Q 100 48 114 53" stroke="#cfcfd5" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+</svg>

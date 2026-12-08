@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 340" width="200" height="340">
+<title>serva Dēlia</title>
+<ellipse cx="100" cy="326" rx="58" ry="7" fill="#000" opacity=".12"/><circle cx="96" cy="37" r="14" fill="#e3bd62" stroke="#4a3426" stroke-width="2"/><ellipse cx="100" cy="80" rx="38" ry="41" fill="#e3bd62" stroke="#4a3426" stroke-width="2"/>
+<ellipse cx="85" cy="319" rx="14" ry="6.5" fill="#9a6a3c" stroke="#4a3426" stroke-width="2"/><ellipse cx="115" cy="319" rx="14" ry="6.5" fill="#9a6a3c" stroke="#4a3426" stroke-width="2"/>
+<path d="M 70 118 Q 100 128 130 118 L 140 126 Q 146 190 154 302 L 46 302 Q 54 190 60 126 Z" fill="#7fae5d" stroke="#4a3426" stroke-width="2.4" stroke-linejoin="round"/>
+<rect x="56" y="172" width="88" height="9" rx="4" fill="#8a5a33" stroke="#4a3426" stroke-width="1.8"/><rect x="94" y="171" width="12" height="11" rx="2" fill="#e8c35a" stroke="#4a3426" stroke-width="1.5"/>
+<path d="M 78 150 Q 75 226 72 296" stroke="#000" stroke-opacity="0.14" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M 104 156 Q 106 226 108 296" stroke="#000" stroke-opacity="0.14" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M 124 162 Q 127 226 130 296" stroke="#000" stroke-opacity="0.14" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g><path d="M 83 176 Q 70 196 86 232 Q 100 246 114 232 Q 130 196 117 176 Z" fill="#c4743c" stroke="#4a3426" stroke-width="2.4" stroke-linejoin="round"/><path d="M 86 176 L 88 166 L 112 166 L 114 176 Z" fill="#b2642f" stroke="#4a3426" stroke-width="2.2" stroke-linejoin="round"/><path d="M 76 192 Q 64 196 78 214 M 124 192 Q 136 196 122 214" stroke="#4a3426" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M 80 200 Q 100 208 120 200" stroke="#f1d29a" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<line x1="62" y1="130" x2="83" y2="200" stroke="#4a3426" stroke-width="19" stroke-linecap="round"/>
+<line x1="62" y1="130" x2="83" y2="200" stroke="#f7d7bc" stroke-width="15" stroke-linecap="round"/>
+<line x1="62" y1="130" x2="69.98" y2="156.6" stroke="#4a3426" stroke-width="25" stroke-linecap="round"/>
+<line x1="62" y1="130" x2="69.98" y2="156.6" stroke="#7fae5d" stroke-width="21" stroke-linecap="round"/>
+<circle cx="83" cy="200" r="8.5" fill="#f7d7bc" stroke="#4a3426" stroke-width="2"/>
+<line x1="138" y1="130" x2="117" y2="200" stroke="#4a3426" stroke-width="19" stroke-linecap="round"/>
+<line x1="138" y1="130" x2="117" y2="200" stroke="#f7d7bc" stroke-width="15" stroke-linecap="round"/>
+<line x1="138" y1="130" x2="130.02" y2="156.6" stroke="#4a3426" stroke-width="25" stroke-linecap="round"/>
+<line x1="138" y1="130" x2="130.02" y2="156.6" stroke="#7fae5d" stroke-width="21" stroke-linecap="round"/>
+<circle cx="117" cy="200" r="8.5" fill="#f7d7bc" stroke="#4a3426" stroke-width="2"/>
+
+<path d="M 87 104 L 87 118 Q 100 138 113 118 L 113 104 Z" fill="#f7d7bc" stroke="#4a3426" stroke-width="2.2" stroke-linejoin="round"/>
+<ellipse cx="66" cy="88" rx="6.5" ry="9.5" fill="#f7d7bc" stroke="#4a3426" stroke-width="2"/><ellipse cx="134" cy="88" rx="6.5" ry="9.5" fill="#f7d7bc" stroke="#4a3426" stroke-width="2"/><ellipse cx="100" cy="84" rx="35" ry="39" fill="#f7d7bc" stroke="#4a3426" stroke-width="2.4"/><ellipse cx="78" cy="98" rx="7" ry="4.5" fill="#ff8f8f" opacity=".38"/><ellipse cx="122" cy="98" rx="7" ry="4.5" fill="#ff8f8f" opacity=".38"/><path d="M 98 88 Q 94 96 102 96" stroke="#c9946b" stroke-width="2.2" fill="none" stroke-linecap="round"/><ellipse cx="86" cy="82" rx="7.5" ry="8.5" fill="#fff" stroke="#4a3426" stroke-width="1.5"/>
+<circle cx="86" cy="83" r="5" fill="#5a8fc4"/><circle cx="86" cy="83" r="2.6" fill="#1c1410"/>
+<circle cx="87.8" cy="80.5" r="1.6" fill="#fff"/><path d="M 79 78 l -3.2 -3.2 M 79 82 l -4 -1" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" fill="none"/><ellipse cx="114" cy="82" rx="7.5" ry="8.5" fill="#fff" stroke="#4a3426" stroke-width="1.5"/>
+<circle cx="114" cy="83" r="5" fill="#5a8fc4"/><circle cx="114" cy="83" r="2.6" fill="#1c1410"/>
+<circle cx="115.8" cy="80.5" r="1.6" fill="#fff"/><path d="M 121 78 l 3.2 -3.2 M 121 82 l 4 -1" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" fill="none"/><path d="M 78 69.5 Q 86 63 94 66.5" stroke="#c79a40" stroke-width="2.8" stroke-linecap="round" fill="none"/><path d="M 106 66.5 Q 114 63 122 69.5" stroke="#c79a40" stroke-width="2.8" stroke-linecap="round" fill="none"/><path d="M 88 105 Q 100 117 112 105" stroke="#4a3426" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M 64 86 Q 58 42 100 42 Q 142 42 136 86 Q 130 62 106 57 Q 76 64 64 86 Z" fill="#e3bd62" stroke="#4a3426" stroke-width="2" stroke-linejoin="round"/><path d="M 63 70 Q 100 46 137 70" stroke="#f4efe6" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M 63 70 Q 100 46 137 70" stroke="#4a3426" stroke-width="1.2" fill="none" stroke-dasharray="1 5" stroke-linecap="round"/>
+</svg>

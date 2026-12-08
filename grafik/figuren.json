@@ -1,0 +1,85 @@
+{
+  "projekt": "Bimbis Latein-Coach",
+  "kapitel": "1 und 2 - Die römische Familie",
+  "hinweis": "Eigene, freundliche Zeichnungen (nicht aus dem Schulbuch kopiert). Viewbox der Menschen 200x340, Füße bei y≈320.",
+  "figuren": [
+    {
+      "id": "avus-firmus",
+      "latein": "avus",
+      "deutsch": "Großvater",
+      "name": "Pūblius Cornēlius Firmus",
+      "status": "frei",
+      "svg": "avus-firmus.svg",
+      "png": "avus-firmus.png"
+    },
+    {
+      "id": "pater-priscus",
+      "latein": "pater",
+      "deutsch": "Vater",
+      "name": "Quīntus Cornēlius Prīscus",
+      "status": "frei",
+      "svg": "pater-priscus.svg",
+      "png": "pater-priscus.png"
+    },
+    {
+      "id": "mater-valeria",
+      "latein": "mater",
+      "deutsch": "Mutter",
+      "name": "Valeria",
+      "status": "frei",
+      "svg": "mater-valeria.svg",
+      "png": "mater-valeria.png"
+    },
+    {
+      "id": "filius-faustus",
+      "latein": "filius",
+      "deutsch": "Sohn",
+      "name": "Aulus Cornēlius Faustus",
+      "status": "frei",
+      "svg": "filius-faustus.svg",
+      "png": "filius-faustus.png"
+    },
+    {
+      "id": "filia-cornelia",
+      "latein": "filia",
+      "deutsch": "Tochter",
+      "name": "Cornēlia",
+      "status": "frei",
+      "svg": "filia-cornelia.svg",
+      "png": "filia-cornelia.png"
+    },
+    {
+      "id": "serva-delia",
+      "latein": "serva",
+      "deutsch": "Sklavin",
+      "name": "Dēlia",
+      "status": "Sklavin",
+      "svg": "serva-delia.svg",
+      "png": "serva-delia.png"
+    },
+    {
+      "id": "servus-lycus",
+      "latein": "servus",
+      "deutsch": "Sklave",
+      "name": "Lycus",
+      "status": "Sklave",
+      "svg": "servus-lycus.svg",
+      "png": "servus-lycus.png"
+    },
+    {
+      "id": "catella-issa",
+      "latein": "catella",
+      "deutsch": "Hündin",
+      "name": "Issa",
+      "status": "Haustier",
+      "svg": "catella-issa.svg",
+      "png": "catella-issa.png",
+      "variante": {
+        "id": "catella-issa-botellum",
+        "beschreibung": "Issa mit Würstchen (botellum) im Maul",
+        "svg": "catella-issa-botellum.svg",
+        "png": "catella-issa-botellum.png"
+      }
+    }
+  ]
+}

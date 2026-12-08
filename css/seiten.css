@@ -1,0 +1,70 @@
+/* Start, Villa, Station, Runde, Ergebnis, Freies Üben */
+
+/* ---------- Start: quer Bild links, hochkant Bild oben ---------- */
+.start { flex-direction: row; align-items: center; padding: 24px; gap: 24px; }
+.start-bild { flex: 1; display: flex; justify-content: center; }
+.start-bild img { width: 100%; max-width: 440px; }
+.start-inhalt { flex: 1.2; max-width: 520px; }
+@media (orientation: portrait), (max-width: 760px) {
+  .start { flex-direction: column; align-items: center; }
+  .start-bild img { max-width: 340px; }
+  .start-inhalt { width: 100%; }
+}
+
+/* ---------- Villa ---------- */
+.villa-rahmen { flex: 1; display: flex; align-items: flex-start; justify-content: center; }
+.villa { position: relative; width: 100%; max-width: calc((100vh - 170px) * 4 / 3); min-width: 300px; aspect-ratio: 4 / 3; }
+.villa-bild { width: 100%; height: 100%; }
+.villa-station {
+  position: absolute; transform: translate(-50%, -29px); background: none; border: none; padding: 0;
+  display: flex; flex-direction: column; align-items: center; cursor: pointer;
+}
+.villa-station:disabled { cursor: default; }
+.villa-kreis {
+  width: 58px; height: 58px; border-radius: 50%; border: 5px solid; display: flex; align-items: center; justify-content: center;
+  color: #fff; font: 800 24px var(--nunito); box-shadow: 0 2px 6px rgba(0, 0, 0, .25);
+}
+.villa-sterne { background: rgba(251, 247, 238, .85); border-radius: 8px; padding: 0 4px; line-height: 1.1; }
+@media (max-width: 700px) { .villa-kreis { width: 44px; height: 44px; font-size: 19px; border-width: 4px; } }
+
+/* ---------- Station ---------- */
+.station { flex-direction: row; gap: 16px; align-items: stretch; }
+.station-bild { flex: 1; display: flex; flex-direction: column; align-items: center; min-width: 0; }
+.station-bild > .knopf { align-self: flex-start; }
+.station-gast { width: 100%; max-height: 62vh; flex: 1; padding: 8px; }
+.station-figuren { display: flex; justify-content: center; flex-wrap: wrap; }
+.station-klein { height: 90px; padding: 2px; }
+.station-text { flex: 1.4; min-width: 0; padding-left: 8px; }
+@media (max-width: 760px) {
+  .station { flex-direction: column; }
+  .station-gast { max-height: 36vh; }
+  .station-klein { height: 70px; }
+}
+
+/* ---------- Runde ---------- */
+.runde { min-height: 100vh; min-height: 100dvh; padding-top: 8px; padding-bottom: 8px; }
+.runde-kopf { display: flex; align-items: center; gap: 4px; }
+.runde-mitte { flex: 1; display: flex; gap: 8px; min-height: 0; }
+.runde-aufgabe { flex: 1; min-width: 0; padding: 8px; }
+.runde-gast { width: 130px; display: flex; flex-direction: column; justify-content: flex-end; }
+.runde-gast img { width: 100%; }
+.rueckmeldung-fuss { position: sticky; bottom: 0; padding-bottom: 8px; background: var(--creme); }
+@media (max-width: 760px) { .runde-gast { width: 80px; } }
+
+/* ---------- Ergebnis ---------- */
+.ergebnis { align-items: center; padding: 24px; }
+.jubel { display: flex; justify-content: center; height: 130px; padding: 8px 0; gap: 8px; }
+.jubel img { height: 100%; }
+.merken { text-align: left; max-width: 760px; }
+
+/* ---------- Freies Üben ---------- */
+.frei-kacheln { display: flex; flex-wrap: wrap; gap: 10px; padding: 0 3px; }
+.frei-kachel {
+  width: 230px; min-height: 104px; text-align: left; cursor: pointer; padding: 14px; border-radius: 18px;
+  background: #fff; border: 2px solid var(--akzent);
+}
+.frei-kachel h2 { font: 800 20px/26px var(--nunito); margin: 0; color: var(--akzent); }
+.frei-kachel p { font: 400 16px/22px var(--nunito); margin: 0; color: var(--braun-hell); }
+@media (max-width: 760px) { .frei-kachel { width: calc(50% - 5px); } }
+.lektion-chip { border-color: var(--blau); background: #fff; }
+.lektion-chip.an { background: var(--blau); border-color: var(--blau); color: #fff; }
